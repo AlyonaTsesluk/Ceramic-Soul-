@@ -141,6 +141,16 @@
             line-height: normal;
             text-transform: uppercase;
             text-decoration: none;
+
+            &-active {
+                color: $ui-error;
+                font-size: 20px;
+                font-weight: 500;
+                line-height: 24px;
+                letter-spacing: 0%;
+                text-transform: uppercase;
+                text-decoration: none;
+            }
         }
 
         &__menu {
